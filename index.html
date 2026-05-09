@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>璇璣圖 — Star Gauge</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Ambient paper grain overlay -->
+    <div id="grain"></div>
+
+    <div id="app-container">
+
+        <!-- LEFT: The artifact -->
+        <div id="left-pane">
+            <div id="scroll-top-rod"></div>
+
+            <div id="scroll-body">
+                <div id="scroll-inner">
+
+                    <header id="scroll-header">
+                        <div class="seal" id="seal-left">蘇<br>蕙<br>製</div>
+                        <div id="title-block">
+                            <h1>璇璣圖</h1>
+                            <p class="subtitle">迴文詩 · 前秦 · 苻堅建元年間</p>
+                        </div>
+                        <div class="seal" id="seal-right">回<br>文<br>詩</div>
+                    </header>
+
+                    <div id="grid-container">
+                        <div id="grid-frame">
+                            <div id="grid"></div>
+                        </div>
+                    </div>
+
+                    <footer id="scroll-footer">
+                        <p class="hint">以鼠拖拽選取詩句 · Drag to select lines horizontally, vertically, or diagonally</p>
+                    </footer>
+
+                </div>
+            </div>
+
+            <div id="scroll-bottom-rod"></div>
+        </div>
+
+        <!-- RIGHT: The reading desk -->
+        <div id="sidebar">
+
+            <div id="sidebar-header">
+                <span class="sidebar-title">讀詩 · Reading</span>
+            </div>
+
+            <div class="side-section" id="section-lines">
+                <div class="side-label">所選詩句 Selected Lines</div>
+                <div id="poem-display">
+                    <span class="placeholder">尚未選取 · No lines selected</span>
+                </div>
+            </div>
+
+            <div class="divider-ornament">❧</div>
+
+            <div class="side-section" id="section-translation">
+                <div class="side-label">釋義 Interpretation</div>
+                <div id="translation-block">
+                    <div class="trans-row">
+                        <span class="trans-lang">English</span>
+                        <p id="out-english" class="trans-text placeholder-text">—</p>
+                    </div>
+                </div>
+                <div id="model-badge"></div>
+            </div>
+
+            <div id="controls">
+                <button class="btn-translate" onclick="sendTranslation()">
+                    <span class="btn-icon">譯</span> Translate
+                </button>
+                <button class="btn-reset" onclick="resetAll()">
+                    <span class="btn-icon">清</span> Clear
+                </button>
+            </div>
+
+            <div id="colophon">
+                <p>璇璣圖，前秦苻堅時竇滔妻蘇蕙所作。</p>
+                <p>二十九字見方，可讀詩逾七千首。</p>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
